@@ -1,4 +1,4 @@
-# AIOC Troubleshooting & Knowledge Base
+# AIOC Troubleshooting
 
 This page provides solutions to the most common issues encountered when using the AIOC.
 
